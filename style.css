@@ -1,8 +1,8 @@
 /* Custom CSS: tukar --accent untuk menukar warna utama portfolio.
    Bootstrap menyediakan grid, utilities, navbar, button dan card. */
 :root {
-    --accent: #155e63;
-    --accent-dark: #10474a;
+    --accent: #2563eb;
+    --accent-dark: #1d4ed8;
     --ink: #172b38;
     --muted: #526471;
     --line: #dbe3e8;
